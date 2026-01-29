@@ -1,0 +1,6 @@
+transaction_id,amount,type,timestamp
+1,500,debit,2026-01-01 10:00
+2,700,debit,2026-01-01 10:02
+3,12000,debit,2026-01-01 10:05
+4,50,credit,2026-01-01 11:00
+5,6000,debit,2026-01-01 11:02
